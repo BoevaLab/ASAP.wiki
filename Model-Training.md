@@ -1,6 +1,6 @@
 An example script to train a model using asap has been defined in `tutorials/train.py`.
 
-#### Create training and validation dataset
+### Create training and validation dataset
 
 ```python
 asap.training_datasets(signal_file, genome, train_chroms, val_chroms, generated, blacklist_file=None, unmap_file=None)
@@ -20,7 +20,7 @@ Returns:
    * train_dataset (asap.dataloader.WGDataset): Training dataset
    * val_dataset (asap.dataloader.WGDataset): Validation dataset
 
-#### Train a model
+### Train a model
 
 ```python
 asap.train_model(experiment_name, model, train_dataset, val_dataset, logs_dir, n_gpus=0, max_epochs=70, learning_rate=1e-3, batch_size=64, use_map=False)
