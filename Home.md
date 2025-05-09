@@ -11,8 +11,8 @@ This repository provides a framework for fine-grained prediction of chromatin ac
 
 Use the links below to get started:
 
-* Installation
-* Model Training
-* Model Evaluation
-* Predicting SNV Effects on ATAC-seq
-* Exporting Predictions
+* [Installation](https://github.com/BoevaLab/ASAP/wiki/Installation)
+* [Model Training](https://github.com/BoevaLab/ASAP/wiki/Model-Training)
+* [Model Evaluation](https://github.com/BoevaLab/ASAP/wiki/Model-Evaluation)
+* [Predicting SNV Effects on ATAC-seq](https://github.com/BoevaLab/ASAP/wiki/Predict-SNV-Effects-on-ATAC%E2%80%90seq)
+* [Exporting Predictions](https://github.com/BoevaLab/ASAP/wiki/Export-Predictions)
