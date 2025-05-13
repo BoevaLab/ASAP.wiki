@@ -33,7 +33,7 @@ Evaluates the pre-trained model on the peak or whole-genome dataset.
 
 Args:
    * `experiment_name` (str): The name of the experiment. This will be used to load model checkpoints.
-   * `model` (nn.Module): The model name to evaluate. Choose from [cnn, lstm, dcnn, convnext_cnn, convnext_lstm, convnext_dcnn, convnext_transformer].
+   * `model` (str): The model name to evaluate. Choose from [cnn, lstm, dcnn, convnext_cnn, convnext_lstm, convnext_dcnn, convnext_transformer].
    * `eval_dataset` (asap.dataloader.BaseDataset): The test dataset used for model evaluation.
    * `logs_dir` (str): The directory to load model checkpoints from.
    * `batch_size` (int): The batch size for evaluation.
