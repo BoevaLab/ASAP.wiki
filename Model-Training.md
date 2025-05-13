@@ -29,7 +29,7 @@ Trains the selected model using training and validation datasets.
 
 Args:
    * `experiment_name` (str): The name of the experiment. This will be used to save model checkpoints.
-   * `model` (nn.Module): The name of the model to train. Choose from [cnn, lstm, dcnn, convnext_cnn, convnext_lstm, convnext_dcnn, convnext_transformer].
+   * `model` (str): The name of the model to train. Choose from [cnn, lstm, dcnn, convnext_cnn, convnext_lstm, convnext_dcnn, convnext_transformer].
    * `train_dataset` (asap.dataloader.WGDataset): The training dataset.
    * `val_dataset` (asap.dataloader.WGDataset): The validation dataset.
    * `logs_dir` (str): The directory where the model is saved. 
