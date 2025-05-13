@@ -7,7 +7,7 @@ Export a pre-trained model's predictions as bigwig. One file will be generated f
 
 Args:
    * `experiment_name` (str): The name of the experiment. This will be used to load model checkpoints.
-   * `model` (nn.Module): The model name to evaluate. Choose from [cnn, lstm, dcnn, convnext_cnn, convnext_lstm, convnext_dcnn, convnext_transformer].
+   * `model` (str): The model name to evaluate. Choose from [cnn, lstm, dcnn, convnext_cnn, convnext_lstm, convnext_dcnn, convnext_transformer].
    * `eval_dataset` (asap.dataloader.WGDataset): The whole-genome dataset corresponding to which predictions will be generated.
    * `logs_dir` (str): The directory to load model checkpoints from.
    * `out_dir` (str): The directory to save bigwigs. 
