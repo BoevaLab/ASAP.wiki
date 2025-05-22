@@ -1,7 +1,7 @@
 An example script to predict SNV effects using asap has been defined in `tutorials/predict_snv_atac.py`.
 
 ```python
-asap.predict_snv_atac(experiment_name, model, snv_file, signal_file, logs_dir, out_dir, genome, chroms=[*range(1,23)], use_map=False)
+asap.predict_snv_atac(experiment_name, model, snv_file, signal_file, logs_dir, out_dir, genome, chroms=[*range(1,23)], use_map=False, export_bigwig=None)
 ```
 Predict ATAC-seq for SNVs using a pre-trained model. The results are stored in a csv with allele-specific predictions for each SNV.
 
@@ -15,6 +15,7 @@ Args:
    * `genome` (str): The reference genome.
    * `chroms` (List[int]): List of chromosomes to consider for prediction.
    * `use_map` (bool): Whether to use mappability for the model.
+   * `export_bigwig` (str): Export predictions as bigwig. Choose from [ref, alt, both].
 
 Returns:
    * None
