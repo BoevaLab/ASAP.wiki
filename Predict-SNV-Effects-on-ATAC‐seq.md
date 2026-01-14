@@ -3,7 +3,7 @@ An example script to predict SNV effects using asap has been defined in `tutoria
 ```python
 asap.predict_snv_atac(experiment_name, model, snv_file, signal_file, logs_dir, out_dir, genome, chroms=[*range(1,23)], use_map=False, export_bigwig=None)
 ```
-Predict ATAC-seq for SNVs using a pre-trained model. The results are stored in a csv with allele-specific predictions for each SNV.
+Predict ATAC-seq for SNVs using a pre-trained model. The results are stored in a csv with allele-specific predictions for each SNV. For each SNV, the predictions are made using a 2048bp DNA sequence centered at the SNV. The csv contains the predicted log-transformed ATAC-seq signal for reference and alternate allele. An example of an input snv file and generated output can be found [here](https://github.com/BoevaLab/ASAP/tree/main/data). 
 
 Args:
    * `experiment_name` (str): The name of the experiment. This will be used to load model checkpoints.
@@ -19,3 +19,7 @@ Args:
 
 Returns:
    * None
+
+### Optional
+[tutorials/plot_snv_atac.ipynb](https://github.com/BoevaLab/ASAP/blob/main/tutorials/plot_snv_atac.ipynb) illustrates how to visualize the predicted ATAC-seq signal and to calculate the fold change between predicted ATAC-seq for the reference and the alternate alleles. An example of such a visualization can be seen below:
+<img width="855" height="408" alt="image" src="https://github.com/user-attachments/assets/66a3fa3a-ba57-4356-85a3-54918216edac" />
